@@ -44,7 +44,7 @@
         </configuration>
       </plugin>
       <plugin>
-        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-shade-plugin</artifactId><version>3.6.1</version>
+        <groupId>org.apache.maven.plugins</groupId><artifactId>maven-shade-plugin</artifactId><version>3.6.2</version>
         <dependencies>
           <dependency><groupId>io.yupiik.maven</groupId><artifactId>maven-shade-transformers</artifactId><version>0.0.5</version></dependency>
         </dependencies>
